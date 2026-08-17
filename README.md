@@ -8,7 +8,7 @@ This repository serves as evidence of completed tasks and code contributions for
 - **Deliverables**: Code implementation, documentation, and supporting evidence files.
 
 ## Contributor Information
-- **Wallet Address**: `0x4...` *(Replace this with your full 0x wallet address shown on the portal)*
+- **Wallet Address**: `0x4E93358F248b563d6715B15E1B9424d0dE4EbA92` *(Replace this with your full 0x wallet address shown on the portal)*
 - **Date**: August 2026
 
 ## Repository Structure
